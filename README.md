@@ -42,6 +42,7 @@ Open knowledge base mirroring the trilingual B2B growth playbooks published on [
 - [ארכיטקטורת הצעת ערך B2B לארגוני Enterprise: מהמסר ל-pipeline](https://extrimify.com/blog/b2b-value-proposition-architecture-for-enterprise) — [Markdown playbook](./playbooks/he/b2b-value-proposition-architecture-for-enterprise.md)
 - [אוטומציית סינון ונישוב לידים B2B: ממענה מהיר לפייפליין מדיד](https://extrimify.com/blog/automating-b2b-lead-qualification-and-routing) — [Markdown playbook](./playbooks/he/automating-b2b-lead-qualification-and-routing.md)
 - [אינטגרציית WhatsApp ו-CRM למכירות B2B עם מעקב SLA](https://extrimify.com/blog/whatsapp-and-crm-integration-for-b2b-sales) — [Markdown playbook](./playbooks/he/whatsapp-and-crm-integration-for-b2b-sales.md)
+- [איך להפוך ציטוטים של Perplexity ו-ChatGPT להזדמנות B2B מדידה](https://extrimify.com/blog/perplexity-and-chatgpt-citation-optimization-b2b) — [Markdown playbook](./playbooks/he/perplexity-and-chatgpt-citation-optimization-b2b.md)
 
 ## English (EN)
 
@@ -78,6 +79,7 @@ Open knowledge base mirroring the trilingual B2B growth playbooks published on [
 - [B2B Value Proposition Architecture for Enterprise Buying Committees](https://extrimify.com/en/blog/b2b-value-proposition-architecture-for-enterprise) — [Markdown playbook](./playbooks/en/b2b-value-proposition-architecture-for-enterprise.md)
 - [Automating B2B Lead Qualification and Routing Across Sales Teams](https://extrimify.com/en/blog/automating-b2b-lead-qualification-and-routing) — [Markdown playbook](./playbooks/en/automating-b2b-lead-qualification-and-routing.md)
 - [WhatsApp and CRM Integration for B2B Sales with SLA Tracking](https://extrimify.com/en/blog/whatsapp-and-crm-integration-for-b2b-sales) — [Markdown playbook](./playbooks/en/whatsapp-and-crm-integration-for-b2b-sales.md)
+- [Turn Perplexity and ChatGPT citations into measurable B2B pipeline](https://extrimify.com/en/blog/perplexity-and-chatgpt-citation-optimization-b2b) — [Markdown playbook](./playbooks/en/perplexity-and-chatgpt-citation-optimization-b2b.md)
 
 ## Spanish (ES)
 
@@ -114,6 +116,7 @@ Open knowledge base mirroring the trilingual B2B growth playbooks published on [
 - [Arquitectura de propuesta de valor B2B para comités enterprise](https://extrimify.com/es/blog/b2b-value-proposition-architecture-for-enterprise) — [Markdown playbook](./playbooks/es/b2b-value-proposition-architecture-for-enterprise.md)
 - [Automatización de calificación y enrutamiento de leads B2B entre equipos](https://extrimify.com/es/blog/automating-b2b-lead-qualification-and-routing) — [Markdown playbook](./playbooks/es/automating-b2b-lead-qualification-and-routing.md)
 - [Integración de WhatsApp y CRM para ventas B2B con seguimiento SLA](https://extrimify.com/es/blog/whatsapp-and-crm-integration-for-b2b-sales) — [Markdown playbook](./playbooks/es/whatsapp-and-crm-integration-for-b2b-sales.md)
+- [Convierte las citas de Perplexity y ChatGPT en pipeline B2B medible](https://extrimify.com/es/blog/perplexity-and-chatgpt-citation-optimization-b2b) — [Markdown playbook](./playbooks/es/perplexity-and-chatgpt-citation-optimization-b2b.md)
 
 ---
 
